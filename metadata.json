@@ -1,0 +1,8 @@
+{
+  "name": "BELETATI — Inteligência em Negócios Imobiliários",
+  "description": "Plataforma imobiliária contemporânea para descoberta de empreendimentos, análise comparativa e atendimento consultivo em negócios imobiliários.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
